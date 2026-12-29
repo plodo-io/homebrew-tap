@@ -27,13 +27,12 @@ and create no account.
 3. Give your talk. The reactions rise over your slides, and your clicks still reach the presentation.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/plodo-io/plodo/master/presenter/packaging/store-screenshots/mac/2-start.png" width="416" alt="Starting a session: the code and QR code to share">
-  <img src="https://raw.githubusercontent.com/plodo-io/plodo/master/presenter/packaging/store-screenshots/mac/5-recap.png" width="416" alt="After the talk: totals and the biggest moments">
+  <img src="https://raw.githubusercontent.com/plodo-io/plodo/master/presenter/packaging/store-screenshots/mac/2-start.png" width="49%" alt="Starting a session: the code and QR code to share">
+  <img src="https://raw.githubusercontent.com/plodo-io/plodo/master/presenter/packaging/store-screenshots/mac/5-recap.png" width="49%" alt="After the talk: totals and the biggest moments">
 </p>
 
-## Good to know
 
-| | |
+| Good to know | |
 | --- | --- |
 | **Needs** | A Mac with Apple silicon, macOS 13 or later |
 | **Updates** | plodo updates itself |
