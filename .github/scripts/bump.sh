@@ -2,7 +2,7 @@
 # Points the cask at the latest release of plodo. Changes nothing when it already does. Needs gh with GH_TOKEN or a login.
 set -euo pipefail
 
-cask="$(dirname "$0")/Casks/plodo.rb"
+cask="$(dirname "$0")/../../Casks/plodo.rb"
 release="$(gh api repos/plodo-io/plodo/releases/latest \
   --jq '[.tag_name, (.assets[] | select(.name == "plodo-macos-aarch64.dmg") | .digest)] | @tsv')"
 read -r tag digest <<< "$release"

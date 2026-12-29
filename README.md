@@ -42,8 +42,3 @@ and create no account.
 
 plodo is free and [open source](https://github.com/plodo-io/plodo). Something not working, or an idea?
 [Open an issue](https://github.com/plodo-io/plodo/issues).
-
----
-
-<sub>Keeping the tap: `bump.sh` points the cask at the latest release, and a workflow runs it every six hours. GitHub pauses
-scheduled workflows after 60 days without a commit; then run <i>bump</i> by hand from the Actions tab.</sub>
