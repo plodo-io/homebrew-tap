@@ -1,6 +1,6 @@
 cask "plodo" do
-  version "2.0.17"
-  sha256 "fb099498a671f014e2e60b55fcbc93c3f73f8c236bf3b78b4e7a7680f266df82"
+  version "2.0.18"
+  sha256 "2a4e53be163955c8a2d51ec3537ff17f8dfadafd0a6973cf420ed029a880032b"
 
   url "https://github.com/plodo-io/plodo/releases/download/v#{version}/plodo-macos-aarch64.dmg"
   name "plodo"
